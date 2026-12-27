@@ -67,6 +67,11 @@
       "trigger": "Using user content for anything beyond providing the service: research, comparisons between users, aggregate datasets, marketing."
     },
     {
+      "id": "terms.change",
+      "category": "Data use",
+      "trigger": "Changing your privacy policy, terms of service, consent screens, or cookie banner."
+    },
+    {
       "id": "source.sensitive",
       "category": "New sources of data",
       "trigger": "Health, wearable, or financial-account integrations."
