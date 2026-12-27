@@ -29,7 +29,7 @@
     {
       "id": "ai.decisions",
       "category": "AI",
-      "trigger": "Using model output to make or influence decisions about people: employment, credit, housing, insurance, health care, education."
+      "trigger": "Using model output to make or materially influence decisions about people: employment, credit, housing, insurance, health care, education, or public benefits. These can be consequential decisions (Colorado), significant decisions (California), automated employment decision tools (New York City), or high-risk uses (EU AI Act), even when a person makes the final call."
     },
     {
       "id": "ai.training",
